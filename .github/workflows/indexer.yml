@@ -17,6 +17,7 @@ permissions:
 
 jobs:
   check-and-index:
+    if: github.repository == 'rotorflight/rotorflight-presets'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
