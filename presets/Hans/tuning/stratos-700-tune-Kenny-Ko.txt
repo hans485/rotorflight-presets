@@ -1,0 +1,448 @@
+#$ TITLE: Stratos 700 tune
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 4.6
+
+
+#$ CATEGORY: SETUP
+#$ STATUS: EXPERIMENTAL
+#$ KEYWORDS: TUNING
+#$ AUTHOR: Kenny Ko
+
+
+ 
+#$ DESCRIPTION: Apply this preset to your preferred profile and Rate profile.
+#$ DESCRIPTION: This is the tune from Kenny Ko for the stratos 700
+#$ DESCRIPTION: Before applying this tune make sure you have maidened already the heli and confirmed the gyro filters are working correctly.
+
+#$ Warning: Make sure you have done the maiden and you have confirmed the gyro filters are working properly.
+
+#$ PRIORITY: 0
+
+
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) On which profile must the tune be applied?
+    #$ OPTION BEGIN (UNCHECKED): Profile 1
+    profile 0
+    set profile_name = -
+    set pid_mode = 3
+    set pitch_p_gain = 175
+    set pitch_i_gain = 100
+    set pitch_d_gain = 43
+    set pitch_f_gain = 100
+    set pitch_b_gain = 0
+    set pitch_o_gain = 60
+    set roll_p_gain = 60
+    set roll_i_gain = 100
+    set roll_d_gain = 3
+    set roll_f_gain = 100
+    set roll_b_gain = 0
+    set roll_o_gain = 60
+    set yaw_p_gain = 190
+    set yaw_i_gain = 170
+    set yaw_d_gain = 0
+    set yaw_b_gain = 0
+    set yaw_f_gain = 0
+    set pitch_d_cutoff = 20
+    set pitch_b_cutoff = 20
+    set pitch_gyro_cutoff = 250
+    set roll_d_cutoff = 20
+    set roll_b_cutoff = 20
+    set roll_gyro_cutoff = 250
+    set yaw_d_cutoff = 30
+    set yaw_b_cutoff = 30
+    set yaw_gyro_cutoff = 250
+    set yaw_cw_stop_gain = 70
+    set yaw_ccw_stop_gain = 58
+    set yaw_precomp_cutoff = 15
+    set yaw_cyclic_ff_gain = 3
+    set yaw_collective_ff_gain = 18
+    set yaw_inertia_precomp_gain = 0
+    set yaw_inertia_precomp_cutoff = 25
+    set pitch_collective_ff_gain = 0
+    set cyclic_cross_coupling_gain = 5
+    set cyclic_cross_coupling_ratio = 10
+    set cyclic_cross_coupling_cutoff = 25
+    set error_limit = 40,40,45
+    set offset_limit = 50,50
+    set error_decay_time_ground = 25
+    set error_decay_time_cyclic = 150
+    set error_decay_time_yaw = 0
+    set error_decay_limit_cyclic = 12
+    set error_decay_limit_yaw = 0
+    set offset_flood_relax_level = 40
+    set offset_flood_relax_cutoff = 3
+    set iterm_relax_type = RPY
+    set iterm_relax_level = 40,40,40
+    set iterm_relax_cutoff = 12,12,25
+    set angle_level_strength = 40
+    set angle_level_limit = 55
+    set horizon_level_strength = 40
+    set horizon_transition = 75
+    set horizon_tilt_effect = 75
+    set horizon_tilt_expert_mode = OFF
+    set acro_trainer_angle_limit = 20
+    set acro_trainer_lookahead_ms = 50
+    set acro_trainer_gain = 75
+    set rescue_mode = OFF
+    set rescue_flip = ON
+    set rescue_flip_gain = 200
+    set rescue_level_gain = 100
+    set rescue_pull_up_time = 3
+    set rescue_climb_time = 10
+    set rescue_flip_time = 20
+    set rescue_exit_time = 5
+    set rescue_pull_up_collective = 650
+    set rescue_climb_collective = 450
+    set rescue_hover_collective = 350
+    set rescue_hover_altitude = 500
+    set rescue_alt_p_gain = 20
+    set rescue_alt_i_gain = 20
+    set rescue_alt_d_gain = 10
+    set rescue_max_sp_rate = 300
+    set rescue_max_sp_accel = 3000
+    set rescue_max_collective = 500
+    set gov_use_fallback_precomp = OFF
+    set gov_use_pid_spoolup = OFF
+    set gov_use_voltage_comp = OFF
+    set gov_use_dyn_min_throttle = OFF
+    set gov_headspeed = 1700
+    set gov_gain = 50
+    set gov_p_gain = 40
+    set gov_i_gain = 50
+    set gov_d_gain = 0
+    set gov_f_gain = 12
+    set gov_p_limit = 20
+    set gov_i_limit = 95
+    set gov_d_limit = 20
+    set gov_f_limit = 100
+    set gov_tta_gain = 0
+    set gov_tta_limit = 17
+    set gov_yaw_ff_weight = 10
+    set gov_cyclic_ff_weight = 10
+    set gov_collective_ff_weight = 80
+    set gov_max_throttle = 100
+    set gov_min_throttle = 10
+    set gov_fallback_drop = 10
+    set gov_collective_curve = 20
+    set gov_dyn_min_throttle = 80
+	#$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Profile 2
+    profile 1
+    set profile_name = -
+    set pid_mode = 3
+    set pitch_p_gain = 150
+    set pitch_i_gain = 82
+    set pitch_d_gain = 50
+    set pitch_f_gain = 100
+    set pitch_b_gain = 0
+    set pitch_o_gain = 80
+    set roll_p_gain = 60
+    set roll_i_gain = 82
+    set roll_d_gain = 3
+    set roll_f_gain = 100
+    set roll_b_gain = 0
+    set roll_o_gain = 80
+    set yaw_p_gain = 160
+    set yaw_i_gain = 180
+    set yaw_d_gain = 1
+    set yaw_b_gain = 0
+    set yaw_f_gain = 0
+    set pitch_d_cutoff = 20
+    set pitch_b_cutoff = 20
+    set pitch_gyro_cutoff = 250
+    set roll_d_cutoff = 20
+    set roll_b_cutoff = 20
+    set roll_gyro_cutoff = 250
+    set yaw_d_cutoff = 30
+    set yaw_b_cutoff = 30
+    set yaw_gyro_cutoff = 250
+    set yaw_cw_stop_gain = 73
+    set yaw_ccw_stop_gain = 62
+    set yaw_precomp_cutoff = 15
+    set yaw_cyclic_ff_gain = 3
+    set yaw_collective_ff_gain = 5
+    set yaw_inertia_precomp_gain = 0
+    set yaw_inertia_precomp_cutoff = 25
+    set pitch_collective_ff_gain = 0
+    set cyclic_cross_coupling_gain = 5
+    set cyclic_cross_coupling_ratio = 10
+    set cyclic_cross_coupling_cutoff = 25
+    set error_limit = 40,40,45
+    set offset_limit = 50,50
+    set error_decay_time_ground = 25
+    set error_decay_time_cyclic = 150
+    set error_decay_time_yaw = 0
+    set error_decay_limit_cyclic = 12
+    set error_decay_limit_yaw = 0
+    set offset_flood_relax_level = 40
+    set offset_flood_relax_cutoff = 3
+    set iterm_relax_type = RPY
+    set iterm_relax_level = 40,40,40
+    set iterm_relax_cutoff = 12,12,25
+    set angle_level_strength = 40
+    set angle_level_limit = 55
+    set horizon_level_strength = 40
+    set horizon_transition = 75
+    set horizon_tilt_effect = 75
+    set horizon_tilt_expert_mode = OFF
+    set acro_trainer_angle_limit = 20
+    set acro_trainer_lookahead_ms = 50
+    set acro_trainer_gain = 75
+    set rescue_mode = OFF
+    set rescue_flip = ON
+    set rescue_flip_gain = 200
+    set rescue_level_gain = 100
+    set rescue_pull_up_time = 3
+    set rescue_climb_time = 10
+    set rescue_flip_time = 20
+    set rescue_exit_time = 5
+    set rescue_pull_up_collective = 650
+    set rescue_climb_collective = 450
+    set rescue_hover_collective = 350
+    set rescue_hover_altitude = 500
+    set rescue_alt_p_gain = 20
+    set rescue_alt_i_gain = 20
+    set rescue_alt_d_gain = 10
+    set rescue_max_sp_rate = 300
+    set rescue_max_sp_accel = 3000
+    set rescue_max_collective = 500
+    set gov_use_fallback_precomp = OFF
+    set gov_use_pid_spoolup = OFF
+    set gov_use_voltage_comp = OFF
+    set gov_use_dyn_min_throttle = OFF
+    set gov_headspeed = 2000
+    set gov_gain = 70
+    set gov_p_gain = 50
+    set gov_i_gain = 50
+    set gov_d_gain = 0
+    set gov_f_gain = 12
+    set gov_p_limit = 20
+    set gov_i_limit = 95
+    set gov_d_limit = 20
+    set gov_f_limit = 100
+    set gov_tta_gain = 0
+    set gov_tta_limit = 20
+    set gov_yaw_ff_weight = 10
+    set gov_cyclic_ff_weight = 10
+    set gov_collective_ff_weight = 80
+    set gov_max_throttle = 100
+    set gov_min_throttle = 10
+    set gov_fallback_drop = 10
+    set gov_collective_curve = 20
+    set gov_dyn_min_throttle = 80
+    #$ OPTION END
+    #$ Option BEGIN (UNCHECKED): Profile 3
+    profile 2
+    set profile_name = -
+    set pid_mode = 3
+    set pitch_p_gain = 145
+    set pitch_i_gain = 85
+    set pitch_d_gain = 43
+    set pitch_f_gain = 100
+    set pitch_b_gain = 0
+    set pitch_o_gain = 100
+    set roll_p_gain = 70
+    set roll_i_gain = 85
+    set roll_d_gain = 3
+    set roll_f_gain = 100
+    set roll_b_gain = 0
+    set roll_o_gain = 100
+    set yaw_p_gain = 136
+    set yaw_i_gain = 185
+    set yaw_d_gain = 1
+    set yaw_b_gain = 0
+    set yaw_f_gain = 10
+    set pitch_d_cutoff = 20
+    set pitch_b_cutoff = 20
+    set pitch_gyro_cutoff = 250
+    set roll_d_cutoff = 20
+    set roll_b_cutoff = 20
+    set roll_gyro_cutoff = 250
+    set yaw_d_cutoff = 30
+    set yaw_b_cutoff = 30
+    set yaw_gyro_cutoff = 250
+    set yaw_cw_stop_gain = 70
+    set yaw_ccw_stop_gain = 65
+    set yaw_precomp_cutoff = 15
+    set yaw_cyclic_ff_gain = 3
+    set yaw_collective_ff_gain = 20
+    set yaw_inertia_precomp_gain = 0
+    set yaw_inertia_precomp_cutoff = 25
+    set pitch_collective_ff_gain = 0
+    set cyclic_cross_coupling_gain = 5
+    set cyclic_cross_coupling_ratio = 10
+    set cyclic_cross_coupling_cutoff = 25
+    set error_limit = 40,40,45
+    set offset_limit = 50,50
+    set error_decay_time_ground = 25
+    set error_decay_time_cyclic = 150
+    set error_decay_time_yaw = 0
+    set error_decay_limit_cyclic = 12
+    set error_decay_limit_yaw = 0
+    set offset_flood_relax_level = 40
+    set offset_flood_relax_cutoff = 3
+    set iterm_relax_type = RPY
+    set iterm_relax_level = 40,40,40
+    set iterm_relax_cutoff = 12,12,25
+    set angle_level_strength = 40
+    set angle_level_limit = 55
+    set horizon_level_strength = 40
+    set horizon_transition = 75
+    set horizon_tilt_effect = 75
+    set horizon_tilt_expert_mode = OFF
+    set acro_trainer_angle_limit = 20
+    set acro_trainer_lookahead_ms = 50
+    set acro_trainer_gain = 75
+    set rescue_mode = OFF
+    set rescue_flip = ON
+    set rescue_flip_gain = 200
+    set rescue_level_gain = 100
+    set rescue_pull_up_time = 3
+    set rescue_climb_time = 10
+    set rescue_flip_time = 20
+    set rescue_exit_time = 5
+    set rescue_pull_up_collective = 650
+    set rescue_climb_collective = 450
+    set rescue_hover_collective = 350
+    set rescue_hover_altitude = 500
+    set rescue_alt_p_gain = 20
+    set rescue_alt_i_gain = 20
+    set rescue_alt_d_gain = 10
+    set rescue_max_sp_rate = 300
+    set rescue_max_sp_accel = 3000
+    set rescue_max_collective = 500
+    set gov_use_fallback_precomp = OFF
+    set gov_use_pid_spoolup = OFF
+    set gov_use_voltage_comp = OFF
+    set gov_use_dyn_min_throttle = OFF
+    set gov_headspeed = 2200
+    set gov_gain = 60
+    set gov_p_gain = 60
+    set gov_i_gain = 50
+    set gov_d_gain = 0
+    set gov_f_gain = 12
+    set gov_p_limit = 20
+    set gov_i_limit = 95
+    set gov_d_limit = 20
+    set gov_f_limit = 100
+    set gov_tta_gain = 0
+    set gov_tta_limit = 20
+    set gov_yaw_ff_weight = 10
+    set gov_cyclic_ff_weight = 10
+    set gov_collective_ff_weight = 80
+    set gov_max_throttle = 100
+    set gov_min_throttle = 10
+    set gov_fallback_drop = 10
+    set gov_collective_curve = 20
+    set gov_dyn_min_throttle = 80
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) On which rateprofile must the tune be applied?
+    #$ OPTION BEGIN (UNCHECKED): Rate profile 1
+    rateprofile 0
+    set rateprofile_name = -
+    set rates_type = ROTORFLIGHT
+    set roll_rc_rate = 70
+    set pitch_rc_rate = 70
+    set yaw_rc_rate = 120
+    set collective_rc_rate = 104
+    set roll_expo = 25
+    set pitch_expo = 25
+    set yaw_expo = 50
+    set collective_expo = 0
+    set roll_srate = 27
+    set pitch_srate = 27
+    set yaw_srate = 50
+    set collective_srate = 13
+    set roll_accel_limit = 0
+    set pitch_accel_limit = 0
+    set yaw_accel_limit = 0
+    set collective_accel_limit = 0
+    set roll_level_expo = 0
+    set pitch_level_expo = 0
+    set roll_response = 0
+    set pitch_response = 0
+    set yaw_response = 0
+    set collective_response = 0
+    set cyclic_ring = 150
+    set cyclic_polar = OFF
+    set setpoint_boost_gain = 0,0,0,0
+    set setpoint_boost_cutoff = 15,15,90,15
+    set yaw_dynamic_ceiling_gain = 0
+    set yaw_dynamic_deadband_gain = 10
+    set yaw_dynamic_deadband_filter = 60
+    set yaw_dynamic_deadband_cutoff = 50
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Rate profile 2
+    rateprofile 1
+    set rateprofile_name = -
+    set rates_type = ROTORFLIGHT
+    set roll_rc_rate = 70
+    set pitch_rc_rate = 70
+    set yaw_rc_rate = 120
+    set collective_rc_rate = 104
+    set roll_expo = 25
+    set pitch_expo = 25
+    set yaw_expo = 50
+    set collective_expo = 0
+    set roll_srate = 27
+    set pitch_srate = 27
+    set yaw_srate = 50
+    set collective_srate = 13
+    set roll_accel_limit = 0
+    set pitch_accel_limit = 0
+    set yaw_accel_limit = 0
+    set collective_accel_limit = 0
+    set roll_level_expo = 0
+    set pitch_level_expo = 0
+    set roll_response = 0
+    set pitch_response = 0
+    set yaw_response = 0
+    set collective_response = 0
+    set cyclic_ring = 150
+    set cyclic_polar = OFF
+    set setpoint_boost_gain = 0,0,0,0
+    set setpoint_boost_cutoff = 15,15,90,15
+    set yaw_dynamic_ceiling_gain = 0
+    set yaw_dynamic_deadband_gain = 10
+    set yaw_dynamic_deadband_filter = 60
+    set yaw_dynamic_deadband_cutoff = 50
+    #$ OPTION END
+    #$ Option BEGIN (UNCHECKED): Rate profile 3
+    rateprofile 2
+    set rateprofile_name = -
+    set rates_type = ROTORFLIGHT
+    set roll_rc_rate = 70
+    set pitch_rc_rate = 70
+    set yaw_rc_rate = 120
+    set collective_rc_rate = 104
+    set roll_expo = 34
+    set pitch_expo = 34
+    set yaw_expo = 50
+    set collective_expo = 0
+    set roll_srate = 35
+    set pitch_srate = 35
+    set yaw_srate = 60
+    set collective_srate = 13
+    set roll_accel_limit = 0
+    set pitch_accel_limit = 0
+    set yaw_accel_limit = 0
+    set collective_accel_limit = 0
+    set roll_level_expo = 0
+    set pitch_level_expo = 0
+    set roll_response = 0
+    set pitch_response = 0
+    set yaw_response = 0
+    set collective_response = 0
+    set cyclic_ring = 150
+    set cyclic_polar = OFF
+    set setpoint_boost_gain = 0,0,0,0
+    set setpoint_boost_cutoff = 15,15,90,15
+    set yaw_dynamic_ceiling_gain = 0
+    set yaw_dynamic_deadband_gain = 10
+    set yaw_dynamic_deadband_filter = 60
+    set yaw_dynamic_deadband_cutoff = 50
+    #$ OPTION END
+#$ OPTION_GROUP END
