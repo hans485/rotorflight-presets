@@ -20,7 +20,7 @@
 
 
 
-#$ OPTION_GROUP BEGIN: (EXCLUSIVE) On which profile must the tune be applied?
+#$ OPTION_GROUP BEGIN: On which profile must the tune be applied?
     #$ OPTION BEGIN (UNCHECKED): Profile 1
     profile 0
     set profile_name = -
@@ -339,7 +339,7 @@
 #$ OPTION_GROUP END
 
 
-#$ OPTION_GROUP BEGIN: (EXCLUSIVE) On which rateprofile must the tune be applied?
+#$ OPTION_GROUP BEGIN: On which rateprofile must the tune be applied?
     #$ OPTION BEGIN (UNCHECKED): Rate profile 1
     rateprofile 0
     set rateprofile_name = -
