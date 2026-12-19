@@ -151,6 +151,8 @@
       "The Rotorflight Team"
     ],
     "keywords": [
+      "3 blade",
+      "3-blade",
       "bec",
       "Bufferpack",
       "Dashboards",
@@ -1079,6 +1081,27 @@
       "force_options_review": true
     },
     {
+      "fullPath": "presets/Rotorflight/setup/Nexus-X-Stratos200-3blade.txt",
+      "hash": "a5917e2df81ce7471d2cd98c355a6987a375fc1f0b00e4f89bbcc1f436331c17",
+      "title": "Stratos 200 3-blade setup and tune (4S)",
+      "firmware_version": [
+        "4.6"
+      ],
+      "board_name": [
+        "NEXUS_X"
+      ],
+      "category": "SETUP",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "Stratos 200",
+        "3-blade",
+        "3 blade"
+      ],
+      "author": "Rotorflight",
+      "priority": 0,
+      "force_options_review": true
+    },
+    {
       "fullPath": "presets/Rotorflight/setup/Nexus-X.txt",
       "hash": "dba13b06b49623ff02881dcb2eb95e0146911eef93544d240499b49696cf9fea",
       "title": "Stratos 200 setup and tune (4S)",
@@ -1092,6 +1115,27 @@
       "status": "EXPERIMENTAL",
       "keywords": [
         "Stratos 200"
+      ],
+      "author": "Rotorflight",
+      "priority": 0,
+      "force_options_review": true
+    },
+    {
+      "fullPath": "presets/Rotorflight/setup/Nexus-XR-Stratos200-3blade.txt",
+      "hash": "7aa38141fcdd993b9c82f4e7fd29eacb8dbb2420ef936308495f4664faad2b34",
+      "title": "Stratos 200 3-blade setup and tune (4S)",
+      "firmware_version": [
+        "4.6"
+      ],
+      "board_name": [
+        "NEXUS_XR"
+      ],
+      "category": "SETUP",
+      "status": "OFFICIAL",
+      "keywords": [
+        "Stratos 200",
+        "3-blade",
+        "3 blade"
       ],
       "author": "Rotorflight",
       "priority": 0,
