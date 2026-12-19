@@ -1,19 +1,20 @@
-#$ TITLE: 700 default tune
+#$ TITLE: Stratos 700 tune
 #$ FIRMWARE_VERSION: 4.5
 #$ FIRMWARE_VERSION: 4.6
 
 
 #$ CATEGORY: SETUP
-#$ STATUS: COMMUNITY
+#$ STATUS: EXPERIMENTAL
 #$ KEYWORDS: TUNING
-#$ AUTHOR: Archie RC
+#$ AUTHOR: Kenny Ko
 
 
  
 #$ DESCRIPTION: Apply this preset to your preferred profile and Rate profile.
-#$ DESCRIPTION: This is a suggested starting point for a 700 size 3D heli with a stiff rotor head and blades.
-#$ DESCRIPTION: This is intended for a normal HS (Set to 1800 default). Extreme high or low HS will require tuning Some servos may experience issues keeping up with this tune (D, B, HSI usually)
-#$ DESCRIPTION: The heli should have close to Medium Rpm filters or fine tuned filters, the heli should be mechanically sound. Individual heli's will still require some tuning 
+#$ DESCRIPTION: This is the tune from Kenny Ko for the stratos 700
+#$ DESCRIPTION: Before applying this tune make sure you have maidened already the heli and confirmed the gyro filters are working correctly.
+
+#$ Warning: Make sure you have done the maiden and you have confirmed the gyro filters are working properly.
 
 #$ PRIORITY: 0
 
