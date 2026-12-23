@@ -20,14 +20,13 @@
 
 
 
-#$ OPTION_GROUP BEGIN: On which profile must the tune be applied?
-    #$ OPTION BEGIN (UNCHECKED): Profile 1
+#$ OPTION_GROUP BEGIN: Which profiles do you want to apply.
+    #$ OPTION BEGIN (UNCHECKED): Profile 1 (Headspeed 1500)
     profile 0
-    set profile_name = -
     set pid_mode = 3
     set pitch_p_gain = 175
     set pitch_i_gain = 100
-    set pitch_d_gain = 43
+    set pitch_d_gain = 50
     set pitch_f_gain = 100
     set pitch_b_gain = 0
     set pitch_o_gain = 60
@@ -37,9 +36,9 @@
     set roll_f_gain = 100
     set roll_b_gain = 0
     set roll_o_gain = 60
-    set yaw_p_gain = 190
-    set yaw_i_gain = 170
-    set yaw_d_gain = 0
+    set yaw_p_gain = 270
+    set yaw_i_gain = 220
+    set yaw_d_gain = 40
     set yaw_b_gain = 0
     set yaw_f_gain = 0
     set pitch_d_cutoff = 20
@@ -105,8 +104,8 @@
     set gov_use_pid_spoolup = OFF
     set gov_use_voltage_comp = OFF
     set gov_use_dyn_min_throttle = OFF
-    set gov_headspeed = 1700
-    set gov_gain = 50
+    set gov_headspeed = 1500
+    set gov_gain = 40
     set gov_p_gain = 40
     set gov_i_gain = 50
     set gov_d_gain = 0
@@ -126,25 +125,24 @@
     set gov_collective_curve = 20
     set gov_dyn_min_throttle = 80
 	#$ OPTION END
-    #$ OPTION BEGIN (UNCHECKED): Profile 2
+    #$ OPTION BEGIN (UNCHECKED): Profile 2 (Headspeed 2000)
     profile 1
-    set profile_name = -
     set pid_mode = 3
     set pitch_p_gain = 150
-    set pitch_i_gain = 82
+    set pitch_i_gain = 90
     set pitch_d_gain = 50
     set pitch_f_gain = 100
     set pitch_b_gain = 0
     set pitch_o_gain = 80
     set roll_p_gain = 60
-    set roll_i_gain = 82
+    set roll_i_gain = 90
     set roll_d_gain = 3
     set roll_f_gain = 100
     set roll_b_gain = 0
     set roll_o_gain = 80
-    set yaw_p_gain = 160
+    set yaw_p_gain = 170
     set yaw_i_gain = 180
-    set yaw_d_gain = 1
+    set yaw_d_gain = 40
     set yaw_b_gain = 0
     set yaw_f_gain = 0
     set pitch_d_cutoff = 20
@@ -211,7 +209,7 @@
     set gov_use_voltage_comp = OFF
     set gov_use_dyn_min_throttle = OFF
     set gov_headspeed = 2000
-    set gov_gain = 70
+    set gov_gain = 50
     set gov_p_gain = 50
     set gov_i_gain = 50
     set gov_d_gain = 0
@@ -231,25 +229,24 @@
     set gov_collective_curve = 20
     set gov_dyn_min_throttle = 80
     #$ OPTION END
-    #$ Option BEGIN (UNCHECKED): Profile 3
+    #$ Option BEGIN (UNCHECKED): Profile 3 (headspeed 2260)
     profile 2
-    set profile_name = -
     set pid_mode = 3
     set pitch_p_gain = 145
-    set pitch_i_gain = 85
-    set pitch_d_gain = 43
+    set pitch_i_gain = 90
+    set pitch_d_gain = 50
     set pitch_f_gain = 100
     set pitch_b_gain = 0
-    set pitch_o_gain = 100
-    set roll_p_gain = 70
-    set roll_i_gain = 85
+    set pitch_o_gain = 80
+    set roll_p_gain = 63
+    set roll_i_gain = 90
     set roll_d_gain = 3
     set roll_f_gain = 100
     set roll_b_gain = 0
-    set roll_o_gain = 100
-    set yaw_p_gain = 136
-    set yaw_i_gain = 185
-    set yaw_d_gain = 1
+    set roll_o_gain = 80
+    set yaw_p_gain = 130
+    set yaw_i_gain = 180
+    set yaw_d_gain = 35
     set yaw_b_gain = 0
     set yaw_f_gain = 10
     set pitch_d_cutoff = 20
@@ -315,8 +312,8 @@
     set gov_use_pid_spoolup = OFF
     set gov_use_voltage_comp = OFF
     set gov_use_dyn_min_throttle = OFF
-    set gov_headspeed = 2200
-    set gov_gain = 60
+    set gov_headspeed = 2260
+    set gov_gain = 50
     set gov_p_gain = 60
     set gov_i_gain = 50
     set gov_d_gain = 0
@@ -339,13 +336,12 @@
 #$ OPTION_GROUP END
 
 
-#$ OPTION_GROUP BEGIN: On which rateprofile must the tune be applied?
+#$ OPTION_GROUP BEGIN: Which rate profiles do you want to set
     #$ OPTION BEGIN (UNCHECKED): Rate profile 1
     rateprofile 0
-    set rateprofile_name = -
     set rates_type = ROTORFLIGHT
-    set roll_rc_rate = 70
-    set pitch_rc_rate = 70
+    set roll_rc_rate = 64
+    set pitch_rc_rate = 64
     set yaw_rc_rate = 120
     set collective_rc_rate = 104
     set roll_expo = 25
@@ -377,10 +373,9 @@
     #$ OPTION END
     #$ OPTION BEGIN (UNCHECKED): Rate profile 2
     rateprofile 1
-    set rateprofile_name = -
     set rates_type = ROTORFLIGHT
-    set roll_rc_rate = 70
-    set pitch_rc_rate = 70
+    set roll_rc_rate = 66
+    set pitch_rc_rate = 66
     set yaw_rc_rate = 120
     set collective_rc_rate = 104
     set roll_expo = 25
@@ -412,10 +407,9 @@
     #$ OPTION END
     #$ Option BEGIN (UNCHECKED): Rate profile 3
     rateprofile 2
-    set rateprofile_name = -
     set rates_type = ROTORFLIGHT
-    set roll_rc_rate = 70
-    set pitch_rc_rate = 70
+    set roll_rc_rate = 67
+    set pitch_rc_rate = 67
     set yaw_rc_rate = 120
     set collective_rc_rate = 104
     set roll_expo = 34
